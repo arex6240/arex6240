@@ -1,5 +1,5 @@
 # 💫 About Me:
-CS Undergrad | Agentic AI + LLMs | Web Dev | Exploring Computers
+CS undergrad | Building tools for LLMs, real-time audio, and the web.
 
 
 ## 🌐 Socials:
