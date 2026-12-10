@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 👤 About Me:
 CS undergrad | Building tools for LLMs, real-time audio, and the web.
 
 
